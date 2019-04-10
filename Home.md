@@ -1,6 +1,6 @@
-## Módulo de Gestão de Demandas
+## Sistema de Gestão de Professores/Pesquisadores
 
-Início da concepção: -- / Início do desenvolvimento: Abril de 2017
+Início da concepção: -- / Início do desenvolvimento: Abril de 2019
 
 ### Descrição
 
