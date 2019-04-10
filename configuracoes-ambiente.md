@@ -119,25 +119,25 @@ Instale o PGAdmin pelo apt-get :
 
 ### 2 - Banco de Dados
 
-Caso o banco "sigespp" não esteja criado rodar:
+Caso o banco "sigesdp" não esteja criado rodar:
 
     sudo su postgres
 
-    createdb -E UTF8 --lc-collate='pt_BR.UTF-8' --lc-ctype='pt_BR.UTF-8' -T template0 sigespp
+    createdb -E UTF8 --lc-collate='pt_BR.UTF-8' --lc-ctype='pt_BR.UTF-8' -T template0 sigesdp
 
-    psql -d sigespp -f /usr/share/postgresql/[postgres version number]/contrib/postgis-[postgis version number]/postgis.sql     
-    psql -d sigespp -f /usr/share/postgresql/[postgres version number]/contrib/postgis-[postgis version number]/spatial_ref_sys.sql
-    psql -d sigespp -f /usr/share/postgresql/[postgres version number]/contrib/postgis-[postgis version number]/postgis_comments.sql
-    psql -d sigespp -f /usr/share/postgresql/[postgres version number]/contrib/postgis-[postgis version number]/legacy.sql
+    psql -d sigesdp -f /usr/share/postgresql/[postgres version number]/contrib/postgis-[postgis version number]/postgis.sql     
+    psql -d sigesdp -f /usr/share/postgresql/[postgres version number]/contrib/postgis-[postgis version number]/spatial_ref_sys.sql
+    psql -d sigesdp -f /usr/share/postgresql/[postgres version number]/contrib/postgis-[postgis version number]/postgis_comments.sql
+    psql -d sigesdp -f /usr/share/postgresql/[postgres version number]/contrib/postgis-[postgis version number]/legacy.sql
 
 Criar a Role no banco antes de rodar as evolutions.
 
-    CREATE ROLE sigespp LOGIN
-      ENCRYPTED PASSWORD 'sigespp'
+    CREATE ROLE sigesdp LOGIN
+      ENCRYPTED PASSWORD 'sigesdp'
       SUPERUSER INHERIT CREATEDB NOCREATEROLE NOREPLICATION;
 
-    ALTER ROLE sigespp
-      SET search_path = sigespp, public;
+    ALTER ROLE sigesdp
+      SET search_path = sigesdp, public;
 
 
 ### 3 - Configurando a aplicação
@@ -148,7 +148,7 @@ Baixe o projeto:
 
 Entre na pasta do backend, baixe as dependências:
 
-    cd  sigespp/backend
+    cd  sigesdp/backend
 
     play deps --sync
 
@@ -175,7 +175,7 @@ Brincadeira, tá aqui:
 
 Acesse a pasta frontend do projeto
 
-    cd sigespp/frontend
+    cd sigesdp/frontend
     
 Execute os comandos para baixar as dependências:
 
@@ -187,13 +187,13 @@ Por fim execute o seguinte comando para compilar o frontend:
 
 ### 5 - Criando pastas para execução do projeto
 
-Para o correto funcionamento do sistema, deve-se criar a pasta 'sigespp' no `home`, para isso execute o seguinte comando:
+Para o correto funcionamento do sistema, deve-se criar a pasta 'sigesdp' no `home`, para isso execute o seguinte comando:
 
-    sudo mkdir /home/sigespp
+    sudo mkdir /home/sigesdp
 
 Após a criação da pasta devemos dar permissão a mesma, execute o comando a seguir:
 
-    sudo chmod -R 777 /home/sigespp
+    sudo chmod -R 777 /home/sigesdp
 
 ### 6 - Testando a aplicação
 
@@ -207,4 +207,4 @@ e logo em seguida execute:
 
 por fim acesse o seguinte endereço:
 
-http://localhost:9303/sigespp/
+http://localhost:9303/sigesdp/
