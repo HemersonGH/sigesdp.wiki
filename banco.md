@@ -30,7 +30,7 @@ O seguintes padrões serão utilizados como **REGRA** no desenvolvimento do proj
 **Exemplo**
 
 ```
-sigespp
+sigesdp
 ```
 
 - Palavras reservadas do SQL devem ser escritas todas MAIÚSCULAS.
