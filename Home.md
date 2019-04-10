@@ -1,6 +1,6 @@
 ## Sistema de Gestão de Professores/Pesquisadores
 
-Início da concepção: -- / Início do desenvolvimento: Abril de 2019
+Início do desenvolvimento: Abril de 2019
 
 ### Descrição
 
