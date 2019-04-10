@@ -30,14 +30,14 @@ O seguintes padrões serão utilizados como **REGRA** no desenvolvimento do proj
 **Exemplo**
 
 ```
-analise_sicarf
+sigespp
 ```
 
 - Palavras reservadas do SQL devem ser escritas todas MAIÚSCULAS.
 
 **Exemplo**
 ```sql
-SELECT * FROM analise_sicarf.analise WHERE id = 1;
+SELECT * FROM sigespp.pessoa WHERE id = 1;
 ```
 
 - Toda primary key (PK) será id e toda sequence deverá ser criada utilizando o tipo "serial", que criará a sequence no padrão 'nome_tabela_id_seq'
