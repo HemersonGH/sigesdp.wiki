@@ -18,7 +18,7 @@ O sistema deverá prover uma maneira para gestão das atividades de um docente/p
 ### 2. Documentação de Negócios
 
 - 2.1 [Arquivos](arquivos)
-- 2.2 [Product Backlog]()
+- 2.2 [Product Backlog](product-backlog)
 - 2.3 [Sprints](sprints)
 - 2.4 [Regras](regras)
 - 2.5 [Cenários de Teste](cenarios-teste)
