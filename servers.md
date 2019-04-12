@@ -2,7 +2,7 @@
 
 ### Servidores
 
-Para o ambiente de testes utilizamos o servidor **add aqui** com IP **add ip aqui** para hospedar as aplicações e o servidor **add ip aqui** com IP **add ip aqui** para o banco de dados.
+Para o ambiente de testes utilizamos o servidor **(add aqui)** com IP **(add ip aqui)** para hospedar as aplicações e o servidor **(add ip aqui)** com IP **(add ip aqui)** para o banco de dados.
 
 ### Script de deploy
 
