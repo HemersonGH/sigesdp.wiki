@@ -1,0 +1,3 @@
+### [< Home](home) / Regras
+
+# Regras
