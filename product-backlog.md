@@ -4,10 +4,9 @@
 
 - [Desenvolvimento Web 2019.1 - Roteiro](https://docs.google.com/spreadsheets/d/1DXSoA2IaxTh1ht9yRl6Bd_IMv0F33SsWkgN1tISGVYI/edit#gid=0)
 
-- [Desenvolvimento Web 2019.1 - Descrição]
+- Desenvolvimento Web 2019.1 - Descrição
 
-
-Descrição do sistema: O sistema deverá prover uma maneira para gestão das atividades de
+     Descrição do sistema: O sistema deverá prover uma maneira para gestão das atividades de
 um docente/pesquisador.
    - O site deverá permitir que o professor adicione alunos que o mesmo orienta. As
 categorias dos alunos são: iniciação científica, mestrado, doutorado e
