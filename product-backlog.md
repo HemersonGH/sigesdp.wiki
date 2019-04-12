@@ -19,7 +19,7 @@ o Informações como: Nome do projeto, resumo, ano de início, ano de término,
 (opcional) upload de PDF representando trabalho de conclusão de curso,
 dissertação, tese, etc.
    - O site deverá permitir que o professor adicione aulas que o mesmo leciona. As aulas
-poderão ser classificadas como: aulas para graduação, aulas para pós­graduação.
+poderão ser classificadas como: aulas para graduação, aulas para Pós-Graduação.
       - O site deverá permitir o upload dos materiais didáticos, upload de arquivos
    - O site deverá permitir que o professor adicione seu grupo de pesquisa a qual o
 mesmo faz parte.
@@ -30,4 +30,4 @@ que represente a publicação e o sistema importe os metadados desse
 arquivo que representa uma publicação.
    - O site deverá ter uma página de contato com o professor.
    - O site deverá ter uma página para permitir adicionar informações sobre o professor,
-tais como sua formação, sala, telefone, e­mail, etc.
+tais como sua formação, sala, telefone, Email, etc.
