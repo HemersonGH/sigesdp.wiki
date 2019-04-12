@@ -6,11 +6,11 @@
 
 - Tecnologia Backend: 
     - Oracle Java **`1.8`**
-    - [Play Framework](http://www.playframework.com) versão **`1.5.2`**(adicionar a versão aqui)
+    - [Play Framework](http://www.playframework.com) versão **`1.5.2`**
     - Java 8 Cryptography Extension (JCE)
     
 - Tecnologia Frontend:
-    - [NodeJS (adicionar a versão aqui)](https://nodejs.org/en/) versão **`8.>9.*`**(adicionar a versão aqui)
+    - [NodeJS (v10.15.3)](https://nodejs.org/en/) versão **`8.>9.*`**
     - HTML, CSS, Javascript
     - [VueJS (adicionar a versão aqui)](https://vuejs.org/) 
     - [Pug](https://pugjs.org/api/getting-started.html)
