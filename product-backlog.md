@@ -31,3 +31,5 @@ arquivo que representa uma publicação.
    - O site deverá ter uma página de contato com o professor.
    - O site deverá ter uma página para permitir adicionar informações sobre o professor,
 tais como sua formação, sala, telefone, Email, etc.
+
+- [Itens que serão componentizados](https://drive.google.com/open?id=1-AW3FwUCUqh4lUJeR1PiB-ylyowxgg0kMFx8keDXE8s)
