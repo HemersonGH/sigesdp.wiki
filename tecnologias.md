@@ -20,5 +20,3 @@
     
 - Banco de dados
   - [PostgreSQL](http://www.postgresql.org/) - versão **`9.6`**
-
-  - [teste](link)
