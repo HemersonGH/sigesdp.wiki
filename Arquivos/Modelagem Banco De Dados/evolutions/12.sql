@@ -9,6 +9,16 @@ CREATE TABLE IF NOT EXISTS sigesdp.rel_prof_aluno (
     CONSTRAINT fk_professor_has_aluno_aluno FOREIGN KEY (id_aluno) REFERENCES sigesdp.aluno (id_aluno)
 );
 
+-------------------------- COMENTARIOS -------------------------- 
+COMMENT ON TABLE sigesdp.rel_prof_aluno IS 'Entidade responsável por armazenar relacionamento entre professores e alunos do sistema.';
+COMMENT ON COLUMN sigesdp.rel_prof_aluno.id_professor IS 'Identificador do professor que orienta o aluno.';
+COMMENT ON COLUMN sigesdp.rel_prof_aluno.id_aluno IS 'Identificador do aluno.';
+
+
+-------------------------- GRANTS AND SEQUENCES --------------------------
+GRANT INSERT, SELECT, UPDATE, DELETE ON TABLE sigesdp.rel_prof_aluno TO sigesdp_pa;
+ALTER TABLE sigesdp.rel_prof_aluno OWNER TO postgres;
+
 # --- !Downs
 
 DROP TABLE IF EXISTS sigesdp.rel_prof_aluno;

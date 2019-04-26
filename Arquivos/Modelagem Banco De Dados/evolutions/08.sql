@@ -1,22 +1,25 @@
 # --- !Ups
 
--------------------------- PROFESSOR --------------------------    
-CREATE TABLE IF NOT EXISTS sigesdp.professor (
-    id_professor SERIAL NOT NULL,
-    curriculo_lates TEXT NULL,
-    area_interesse TEXT NULL,
-    formacao_academica TEXT NULL,
-    sala VARCHAR(50) NULL,
-    telefone VARCHAR(20) NULL,
-    id_grupo_pesquisa INTEGER NOT NULL,
-    id_departamento INTEGER NOT NULL,
-    id_usuario INTEGER NOT NULL,
-    PRIMARY KEY (id_professor),
-    CONSTRAINT fk_id_grupo_pesquisa FOREIGN KEY(id_grupo_pesquisa) REFERENCES sigesdp.grupo_pesquisa (id_grupo_pesquisa),
-    CONSTRAINT fk_id_departamento FOREIGN KEY(id_departamento) REFERENCES sigesdp.departamento (id_departamento),
-    CONSTRAINT fk_id_usuario FOREIGN KEY(id_usuario) REFERENCES sigesdp.usuario (id_usuario)
+-------------------------- GRUPO_PESQUISA --------------------------    
+CREATE TABLE IF NOT EXISTS sigesdp.grupo_pesquisa (
+    id_grupo_pesquisa SERIAL NOT NULL,
+    grupo_pesquisa TEXT NOT NULL,
+    id_professor INTEGER NOT NULL,
+    PRIMARY KEY (id_grupo_pesquisa),
+    CONSTRAINT fk_id_professor_grupo_pesquisa FOREIGN KEY(id_professor) REFERENCES sigesdp.professor (id_professor)
 );
+
+-------------------------- COMENTARIOS -------------------------- 
+COMMENT ON TABLE sigesdp.grupo_pesquisa IS 'Entidade responsável por armazenar os grupos de pesquisa do sistema.';
+COMMENT ON COLUMN sigesdp.grupo_pesquisa.id_grupo_pesquisa IS 'Identificador único do grupo de pesquisa.';
+COMMENT ON COLUMN sigesdp.grupo_pesquisa.grupo_pesquisa IS 'Grupo de pesquisa.';
+COMMENT ON COLUMN sigesdp.grupo_pesquisa.grupo_pesquisa IS 'Identificador do grupo de pesquisa do professor.';
+
+
+-------------------------- GRANTS AND SEQUENCES --------------------------
+GRANT INSERT, SELECT, UPDATE, DELETE ON TABLE sigesdp.grupo_pesquisa TO sigesdp_pa;
+ALTER TABLE sigesdp.grupo_pesquisa OWNER TO postgres;
 
 # --- !Downs
 
-DROP TABLE IF EXISTS sigesdp.professor;
+DROP TABLE IF EXISTS sigesdp.grupo_pesquisa;
