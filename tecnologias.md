@@ -5,9 +5,9 @@
 ### Seguem abaixo as tecnologias utilizadas no sistema:
 
 - Tecnologia Backend: 
-    - Oracle Java **`1.8`**
+    - Oracle Java **`11`**
     - [Play Framework](http://www.playframework.com) versão **`v1.5.2`**
-    - Java 8 Cryptography Extension (JCE)
+    - Java 11 Cryptography Extension (JCE)
     
 - Tecnologia Frontend:
     - [NodeJS](https://nodejs.org/en/) versão **`v10.15.3*`**
